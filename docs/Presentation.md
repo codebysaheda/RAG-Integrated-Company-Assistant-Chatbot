@@ -1,11 +1,11 @@
 # RAG Integrated Company Assistant Chatbot
 
 **Vennora Packs · Tara**<br>
-[Open the live demo](https://vennora-packs.jalaram20072005.workers.dev) · [Try the Metro example](https://vennora-packs.jalaram20072005.workers.dev/products/metro) · [Read the return policy](https://vennora-packs.jalaram20072005.workers.dev/policies?version=1#RET-01)
+[Open the live demo](https://vennora-packs.vennorapacks.workers.dev) · [Try the Metro example](https://vennora-packs.vennorapacks.workers.dev/products/metro) · [Read the return policy](https://vennora-packs.vennorapacks.workers.dev/policies?version=1#RET-01)
 
 Tara helps customers of a fictional backpack shop in Hyderabad. It answers questions in English, Telugu script and Romanized Telugu, and links policy answers to the exact version it used.
 
-![Vennora backpack at sunset](https://vennora-packs.jalaram20072005.workers.dev/images/ghats.webp)
+![Vennora backpack at sunset](https://vennora-packs.vennorapacks.workers.dev/images/ghats.webp)
 
 ---
 
@@ -26,7 +26,7 @@ The Metro’s padded sleeve fits a laptop up to **15.6 inches**. Tara gets that 
 | Customer | Avunu, vaadaledu. Tags unnayi. |
 | Tara | Meeru 7 rojullo return request pettachu. Final approval bag inspection meeda depend avuthundi. |
 
-The bag arrived five days ago, is unused and still has its original tags. The customer may request a return review. Approval depends on inspection. [RET-01, version 1](https://vennora-packs.jalaram20072005.workers.dev/policies?version=1#RET-01)
+The bag arrived five days ago, is unused and still has its original tags. The customer may request a return review. Approval depends on inspection. [RET-01, version 1](https://vennora-packs.vennorapacks.workers.dev/policies?version=1#RET-01)
 
 ---
 
@@ -47,7 +47,7 @@ The small catalogue uses keyword ranking and conversation context. It needs no v
 
 > I can’t confirm that from our published information. You can ask for a review using the demo support form.
 
-The published rules do not mention a student discount. Tara offers a support review. The customer decides whether to submit a fictional issue on the [contact page](https://vennora-packs.jalaram20072005.workers.dev/contact).
+The published rules do not mention a student discount. Tara offers a support review. The customer decides whether to submit a fictional issue on the [contact page](https://vennora-packs.vennorapacks.workers.dev/contact).
 
 Only a confirmed submission creates a ticket. The reference works in the same browser session. An administrator can review and update the status.
 
@@ -86,4 +86,4 @@ Delivery counts as day 0. Both return examples use an unused bag with original t
 
 The release also passed **47 automated tests** and loaded all **13 page routes**. These results describe the specific cases tested. Model availability and customer wording can affect later answers.
 
-[Try Tara](https://vennora-packs.jalaram20072005.workers.dev) · [Browse the company policies](https://vennora-packs.jalaram20072005.workers.dev/policies)
+[Try Tara](https://vennora-packs.vennorapacks.workers.dev) · [Browse the company policies](https://vennora-packs.vennorapacks.workers.dev/policies)
